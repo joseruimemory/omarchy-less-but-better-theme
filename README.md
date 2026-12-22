@@ -6,7 +6,7 @@ A light theme for [Omarchy](https://omarchy.org), after Dieter Rams' motto *Weni
 
 *The preview shows the theme with the companion televisor plugin running.*
 
-The background is a television drawn after the Braun FS 80: a phosphor tube on the left, and on the right an aluminium panel with a speaker grille, four knobs, a music display and a workspace dial. Everything else is warm bone (`#d9d2c6`), with dark brown text and a slate grey-blue accent. The terminal colours come from Braun-era palettes: blood red, honey, olive, and greyed cyan and blue. Every text colour reaches at least 4.6:1 against the background.
+The background is a television drawn after the Braun FS 80: a phosphor tube on the left, and on the right an aluminium panel with a speaker grille, four knobs, a music display and a workspace dial. Everything else is warm bone (`#d9d2c6`), with dark brown text and a slate grey-blue accent. The signal colours follow a Dieter Rams palette and are used at full strength, as on Braun's coloured buttons: amber `#ed8008`, orange `#ed3f1c`, red `#bf1b1b` and olive `#736b1e`, a traffic light plus an orange.
 
 ## Install
 
